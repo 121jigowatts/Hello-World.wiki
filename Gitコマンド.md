@@ -14,6 +14,13 @@ $ git status
 ```
 $ git add
 ```
+### ファイルを削除する
+```
+# ファイル
+$ git rm <file name>
+# ディレクトリ
+$ git rm -r <directory name>
+```
 
 ### 変更をローカルリポジトリにコミットする
 ```
